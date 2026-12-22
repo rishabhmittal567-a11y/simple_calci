@@ -17,4 +17,4 @@ A simple GUI-based calculator built using Python and Tkinter.
 2. Open a terminal in the project folder.
 3. Run:
 ```bash
-python my_gui.py
+git clone [https://github.com/rishabhmittal567-a11y/simple_calci.git](https://github.com/rishabhmittal567-a11y/simple_calci.git)
